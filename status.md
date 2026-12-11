@@ -29,17 +29,17 @@
 10. [draft-ietf-idr-ts-flowspec-srv6-policy](https://datatracker.ietf.org/doc/draft-ietf-idr-ts-flowspec-srv6-policy/)
  **Shepherd:** Keyur Patel, WG LC closed on 3/20, submitted on May 9,2026. **-14**, AD review: (8/5/2026), **Authors revision:** 9/5/2026,
  **Next Step:** In IETF LC (ends 10/28/2026), IESG approved on 11/5/2026. 
+ 
+11. [draft-ietf-idr-rt-derived-community](https://datatracker.ietf.org/doc/draft-ietf-idr-rt-derived-community/),  
+    **Shepherd:** Sue Hares 
+    **Status:** Submitted to IESG **16 June, 2026.**, Informational (WG LC: 8/14/2026), IESG review:11/3, Approved: 11/20  
 
 ------
 
 ## Submitted to IESG
-1. [draft-ietf-idr-rt-derived-community](https://datatracker.ietf.org/doc/draft-ietf-idr-rt-derived-community/),  
-    **Shepherd:** Sue Hares 
-    **Status:** Submitted to IESG **16 June, 2026.**, Informational (WG LC: 8/14/2026), IESG review:11/3, **Needs:** Revised ID (1 Discuss)  
-
-2. [draft-ietf-idr-bgp-model-22](https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-model/)  
+1. [draft-ietf-idr-bgp-model-22](https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-model/)  
   **Status:** In WG LC for changes (Ended 9/25/2026)
-  Yang doctors approved, BBF liaison sent, **WG LC:** completed 9/25, Submitted to IESG.  AD's Review done, **needs:** revised ID 
+  Yang doctors approved, BBF liaison sent, **WG LC:** completed 9/25, Submitted to IESG.  AD's Review done,  **needs:-24** 
 
 ------
 ## Submitted to ISE
