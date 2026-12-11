@@ -49,13 +49,17 @@
 ------
 ## Working Group Last Calls
 ### Post WGLC - Waiting for Shepherd Write-up
-1.  [draft-ietf-idr-bgp-ct-srv6](https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-ct-srv6/)-08  
+1. draft-ietf-idr-otc-rs-verification-02(https://datatracker.ietf.org/doc/draft-ietf-idr-otc-rs-verification/) 
+   ***Shepherd:** Susan Hares 
+   **Status:** Awaiting director reviews (RTGDIR, OPSDIR, SECDIR). 
+
+2.  [draft-ietf-idr-bgp-ct-srv6](https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-ct-srv6/)-08  
   **Shepherd**: Susan Hares, **status**: Needs revised ID
   
-2.  [draft-ietf-bess-ebgp-dmz](https://datatracker.ietf.org/doc/html/draft-ietf-bess-ebgp-dmz)  
+3.  [draft-ietf-bess-ebgp-dmz](https://datatracker.ietf.org/doc/html/draft-ietf-bess-ebgp-dmz)  
    **Shepherd:** Jeffrey Haas
    **Status:** Concluded **31 March, 2026**. In BESS, [consensus to publish](https://mailarchive.ietf.org/arch/msg/bess/LDoMLaqy3dCuEWOu_7xTAoIezZU/)    
-    
+ 
 
 ### Pending another WG LC, waiting for revision from authors and Shepherd's ok 
 1. [draft-ietf-idr-sdwan-edge-discovery](https://datatracker.ietf.org/doc/draft-ietf-idr-sdwan-edge-discovery/)  
@@ -84,12 +88,20 @@
 ------
 
 ## Adoptions
-### In-Progress Adoption Calls
+## In-Progress Adoption Calls
+### Core Adoptions  
+1. [draft-smith-idr-rr-deployment-considerations](https://datatracker.ietf.org/doc/draft-smith-idr-rr-deployment-considerations/) 
+**Shepherd:** Sue Hares   Adoption: 11/20 to 12/11,  **Note:** 3 WG draft (Grow, BESS, IDR) **Needs:** WG chairs agreement to adopt 
+
+### Core Adoptions pending (partially discussed) 
+1. [draft-krierhorn-idr-upa](https://datatracker.ietf.org/doc/draft-krierhorn-idr-upa/) 
+**Shepherd:** Susan Hares,  **Adoption call pending:** 12/11, **Needs:** document revision 
 
 #### BGP SR - adopted need upload 
 1. [draft-sa-idr-bgp-srv6-mpls-transport-iw-02](https://datatracker.ietf.org/doc/draft-sa-idr-bgp-srv6-mpls-transport-iw/) 
    **status**:Adoption call: 7/24 to 8/21, approved, waiting for upload as draft-ietf-idr-sr-srv6-mpls-transport-iw-00. 
    **Shepherd**: Susan Hares
+    
 
 ------
 
