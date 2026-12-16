@@ -5,4 +5,3 @@
 ## Adopted, awaiting 2 implementations 
 * [draft-ietf-idr-addpath-paths-limit](https://datatracker.ietf.org/doc/draft-ietf-idr-addpath-paths-limit/) 
 * [draft-ietf-idr-next-next-hop-nodes](https://datatracker.ietf.org/doc/draft-ietf-idr-next-next-hop-nodes/)
-* [draft-ietf-idr-otc-rs-verification](https://datatracker.ietf.org/doc/draft-ietf-idr-otc-rs-verification/) 

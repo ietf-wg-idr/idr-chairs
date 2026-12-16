@@ -2,7 +2,7 @@
 ## At RFC Editor
 1. [draft-ietf-idr-bgpls-sr-vtn-mt](https://datatracker.ietf.org/doc/draft-ietf-idr-bgpls-sr-vtn-mt/)   
   **Shepherd**: Susan Hares  
-  **Status:** Approved 21 October, 2025. MISREF on LSR and SPRING documents.  
+    **Status:** Approved 21 October, 2025. MISREF on LSR and SPRING documents.  
 2. [draft-ietf-idr-flowspec-redirect-ip](https://datatracker.ietf.org/doc/draft-ietf-idr-flowspec-redirect-ip/)
    **Shepherd:** Susan Hares. 
    **Status:** RFC Editor (Feb-07-2026 to Feb-21-2026), Changes: 1 WG LC (3/14 to 3/21, closed 4/16), 5 implementations, IESG Ok: 5/27/2026
@@ -41,7 +41,7 @@
 ## Submitted to IESG
 1. [draft-ietf-idr-bgp-model-23](https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-model/)  
   **Status:** AD review, **needs -24**
-  Yang doctors approved, BBF liaison sent, **WG LC:** completed 9/25, Submitted to IESG.  
+    Yang doctors approved, BBF liaison sent, **WG LC:** completed 9/25, Submitted to IESG.  
 
 ------
 ## Submitted to ISE
@@ -50,7 +50,14 @@
   **Status:** Responded to ISE questions about draft. ISE Editor has restarted ISE investigation. (**12 December, 2025**)
 ------
 ## Working Group Last Calls
+### In Progress WGLC
+
+1. [draft-ietf-idr-otc-rs-verification](https://datatracker.ietf.org/doc/draft-ietf-idr-otc-rs-verification/) (**20 November to 4 December, 2026**)  
+   **Shepherd:** Susan Hares  
+   **Status:** Awaiting consensus to be called.
+
 ### Post WGLC - Waiting for Shepherd Write-up
+
 1. [draft-ietf-idr-otc-rs-verification-02](https://datatracker.ietf.org/doc/draft-ietf-idr-otc-rs-verification/) 
    **Shepherd:** Susan Hares 
    **Status:** Awaiting director reviews (RTGDIR, OPSDIR, SECDIR). 
@@ -72,7 +79,7 @@
 	* [29-30 issue 110](https://github.com/ietf-wg-idr/draft-ietf-idr-sdwan-edge-discovery/issues/118)
     
 	* [30-31 issue 127](https://github.com/ietf-wg-idr/draft-ietf-idr-sdwan-edge-discovery/issues/127)
-   
+     
    * [Pre-32 Pull-request 129](https://github.com/ietf-wg-idr/draft-ietf-idr-sdwan-edge-discovery/pull/129)
    
    * [Pre-32 Pull-request 130](https://github.com/ietf-wg-idr/draft-ietf-idr-sdwan-edge-discovery/pull/130)
@@ -99,15 +106,15 @@
 ### Core Adoptions  
 1. [draft-smith-idr-rr-deployment-considerations](https://datatracker.ietf.org/doc/draft-smith-idr-rr-deployment-considerations/)  
   **Shepherd:** Sue Hares  
-  **Status:** Adoption: 11/20 to 12/11  
-  **Note:** 3 WG draft (Grow, BESS, IDR)  
-  **Needs:** WG chairs agreement to adopt 
+    **Status:** Adoption: 11/20 to 12/11  
+    **Note:** 3 WG draft (Grow, BESS, IDR)  
+    **Needs:** WG chairs agreement to adopt 
 
 ### Core Adoptions pending (partially discussed) 
 1. [draft-krierhorn-idr-upa](https://datatracker.ietf.org/doc/draft-krierhorn-idr-upa/) 
   **Shepherd:** Susan Hares  
-  **Adoption call pending:** 12/11  
-  **Needs:** document revision, security issues.
+    **Adoption call pending:** 12/11  
+    **Needs:** document revision, security issues.
 
 #### BGP SR - adopted need upload 
 1. [draft-sa-idr-bgp-srv6-mpls-transport-iw-02](https://datatracker.ietf.org/doc/draft-sa-idr-bgp-srv6-mpls-transport-iw/)  
