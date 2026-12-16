@@ -1,10 +1,5 @@
 ## BGP Segment Routing Pending Adoptions
 
-### Pending BGP SR adoptions That modify BGP Prefix Attribute (SR-BGP but not in Tunnel Encapsulation/NLRI style)
-
-1. [draft-sa-idr-bgp-srv6-mpls-transport-iw-00](https://datatracker.ietf.org/doc/draft-sa-idr-bgp-srv6-mpls-transport-iw) - **Needs -03** with cross-WG section. 
-   **Shepherd:** Susan Hares
-
 
 ### Pending SR TE (BGP SR with Tunnel Encapsulation [RFC9012])
 ### Spring approval - targeted for December 2026/January 2027 
@@ -19,7 +14,7 @@
 
 
 #### Awaiting draft changes (Shepherd: Susan Hares) and Spring OK 
- 
+
 1. [draft-li-idr-bgp-sr-policy-bfd-extension-03](https://datatracker.ietf.org/doc/draft-li-idr-bgp-sr-policy-bfd-extension)
     **Shepherd:** [(-03)](wiki.ietf.org/e/en/group/idr/Shepherd-SR-BGP-LS/BGP-SR/draft-li-idr-bgp-sr-policy-bfd-extension/) 
     **Status:** Waiting for Spring OK 
