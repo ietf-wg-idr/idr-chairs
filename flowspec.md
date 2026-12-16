@@ -1,11 +1,13 @@
-e# Flowspec Work List
+# Flowspec Work List
+
 Work largely pending sufficient completion of FSv2 core drafts so these can proceed.
 Steps for Flow specification are: 
+
 1. WG LC and Publish FSv1 Extended Community drafts with actions (in process)  
 2. Revise the [draft-ietf-idr-fsv2-ip-basic]- for Filters (done), Extended Community actions (done), Open capabilities (in process) 
 3. Do initial adoption call for FSv2 filters (done) and Extended Community Actions (in process) 
 4. Subsequent calls for FSv2 filters and FS Extended community actions 
-5. Revise FSv2 for ordered actions [draft-hares-idr-fsv2-ip-more-actions] - 
+5. Revise FSv2 for ordered actions [draft-hares-idr-fsv2-more-ip-actions](https://datatracker.ietf.org/doc/draft-hares-idr-fsv2-more-ip-actions/) - 
 6. Do second adoption call for FSv2 actions that require actions  
 
 ## 1. Publish FSv1 Extended Communities for Action
@@ -21,7 +23,7 @@ Steps for Flow specification are:
 ## 2. Flow Specification v2 work - revision of draft-ietf-idr-fsv2-ip-basic-10
 * [draft-ietf-idr-fsv2-ip-basic-10](https://datatracker.ietf.org/doc/draft-ietf-idr-fsv2-ip-basic/) - includes Open Capabilities 
 **Shepherd:** Keyur Patel, **Needs** IETF-127 discussion of open capabilities 
- 
+
 ## 3 Adoption of Filters and Extended Communities 
 ### 3-a Adopted FSv2 Filter drafts (8) 
 * [draft-cui-idr-content-filter-flowspec-03](https://datatracker.ietf.org/doc/draft-cui-idr-content-filter-flowspec/) 
@@ -44,19 +46,19 @@ Steps for Flow specification are:
 
 ## 4 Second round of FSv2 Adoptions  
 ### 4-a FSv2 filters pending 
-* [draft-li-idr-flowspec-sr-policy] 
+* [draft-li-idr-flowspec-sr-policy](https://datatracker.ietf.org/doc/draft-li-idr-flowspec-sr-policy/)
 
 ### 4-b FSv2 filters held for cross-Wg checks 
 * [draft-lin-idr-cats-flowspec-ts-03](datatracker.ietf.org/doc/draft-lin-idr-cats-flowspec-ts-03.txt) 
-* [draft-yi-idr-bgp-fs-edge-service-metadata](https://datatracker.ietf.org/doc/draft-yi-idr-bgp-fs-edge-service-metadata) - needs CATS discussion and draft-ietf-idr-fsv2-more-ip-filters. 
-* [draft-geng-idr-flowspec-sav-06](https://www.ietf.org/archive/id/draft-geng-idr-flowspec-sav-06.txt)
-* [draft-dmc-idr-flowspec-tn-aware-mobility]
-* [draft-song-idr-flowspec-classid-filter] 
+* [draft-yi-idr-bgp-fs-edge-service-metadata](https://datatracker.ietf.org/doc/draft-yi-idr-bgp-fs-edge-service-metadata) - needs CATS discussion and [draft-hares-idr-fsv2-more-ip-filters](https://datatracker.ietf.org/doc/draft-hares-idr-fsv2-more-ip-filters/)
+* [draft-geng-idr-flowspec-sav](https://www.ietf.org/archive/id/draft-geng-idr-flowspec-sav-06.txt)
+* [draft-dmc-idr-flowspec-tn-aware-mobility](https://datatracker.ietf.org/doc/draft-dmc-idr-flowspec-tn-aware-mobility/)
+* [draft-song-idr-flowspec-classid-filter](https://datatracker.ietf.org/doc/draft-song-idr-flowspec-classid-filter/)
 
 ### 5 Base draft on User ordered actios 
-* [draft-hares-idr-fsv2-more-ip-actions](https://www.ietf.org/id/draft-hares-idr-fsv2-more-ip-actions]
+* [draft-hares-idr-fsv2-more-ip-actions](https://www.ietf.org/id/draft-hares-idr-fsv2-more-ip-actions)
 
-### 6.Fsv2 drafts dependent on user ordered actions
+### 6.FSv2 drafts dependent on user ordered actions
 
 ### Other drafts 
 * [draft-cui-idr-flowspec-feedback-binding](https://datatracker.ietf.org/doc/draft-cui-idr-flowspec-feedback-binding/) 
