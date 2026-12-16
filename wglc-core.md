@@ -19,7 +19,6 @@
    **Status:**Requested by Linda Dunbar **21 July, 2025**,  BGPDIR Review OK  
    **Implementations:** [2 implementations](https://wiki.ietf.org/group/idr/implementations/draft-ietf-idr-5g-edge-service-metadata)
    **Next steps**: Resolve review by Keyur Patel. 
-
 2. [draft-ietf-idr-wide-bgp-communities](https://datatracker.ietf.org/doc/draft-ietf-idr-wide-bgp-communities/)-12  
    **Shepherd:** Susan Hares  
    **Status:** *Needs -13* (Jeff Haas, Author)
@@ -29,51 +28,38 @@
 4. [draft-ietf-idr-rpd](https://datatracker.ietf.org/doc/draft-ietf-idr-rpd/)-20  
    **Shepherd:** Susan Hares  
    **Status:** Needs draft-ietf-idr-wide-bgp-communities-13], and then a revision 
-
 5. [draft-ietf-idr-bgp-fsm-iana](https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-fsm-iana/)  
    **Shepherd:** Susan Hares  
    **Status:** Awaiting resolution of comments** from BGPDIR (Alvaro Retana) and OPSDIR (Yingzhen).
-
 6. [draft-ietf-idr-bgp-bfd-strict-mode-15](https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-bfd-strict-mode)  
    **Shepherd:** Susan Hares  
    **Status:** Awaiting resolution of comments from BGPDIR (Alvaro Retana) and OPSDIR (Yingzhen). 
-
 7. [draft-ietf-idr-bgp-bestpath-selection-criteria](https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-bestpath-selection-criteria/)
     **Shepherd:** Susan Hares
     **Status:** **Needs update to [-13]** Past WG LC previously, **Directorate Reviews:** Needs resolution of BGPDIR, OPSDIR, RTGIDR   
     **Implementations:** [Cisco and Juniper](https://wiki.ietf.org/group/idr/implementations/draft-ietf-idr-bgp-bestpath-selection-criteria) 
-
 8. [draft-ietf-idr-rtc-hierarchical-rr](https://datatracker.ietf.org/doc/draft-ietf-idr-rtc-hierarchical-rr)  
    **Shepherd:** Susan Hares
    **Status:** Needs final IDR chair OK, then: BGPDIR, OPSDIR, RTGDIR before WG LC     
    **Implementations** [Poll for implementations](https://mailarchive.ietf.org/arch/msg/idr/bcZ__VB-imTkKvnztpB2E5FRQlc/). **Needs 2nd poll** 
    **Implementation:**: Implementations part A (Add-Paths) and part b 
    Functions for add-paths from HPE/Juniper, Nokia. No implementation from FRR, BIRD. Huawei doesn't support add-paths but may have different mechanism for cluster-looping that may get new text.
-
 9. [draft-ietf-idr-rtc-no-rt](https://datatracker.ietf.org/doc/draft-ietf-idr-rtc-no-rt/)-12  
      **Shepherd:** Susan Hares  
      **Status:** *Needs -13*
      **Implementations:** Cisco, FRR, BIRD (**Needs implementation page**) 
-
 10. [draft-ietf-idr-custom-decision](https://datatracker.ietf.org/doc/draft-ietf-idr-custom-decision/)-08  
    **Shepherd:** Susan Hares 
    **Status:**  *Needs Update*
    **Implementations:** Cisco, FRR, BIRD (**Needs implementation page**)
-
 11. [draft-ietf-idr-best-external](https://datatracker.ietf.org/doc/draft-ietf-idr-best-external/)
       **Shepherd:** Susan Hares
       **Status:** **Needs Update to -06**
       **Implementations:** [Cisco IOS XR, Huawei, Juniper, Nokia](https://wiki.ietf.org/group/idr/implementations/draft-ietf-idr-best-external) (**implementation page needs update**)
-
 12. [drafat-ietf-idr-sla-exchange](https://datatracker.ietf.org/doc/draft-ietf-idr-sla-exchange/)  
       **Shepherd:** Keyur Patel  
       **Status:** **Needs update to -13**, New main author (Sue Hares), waiting until 11/15 for draft opening.  
       **Implementations:** [Cisco IOS and Cisco NX-OS](https://wiki.ietf.org/group/idr/implementations/draft-ietf-idr-sla-exchange) 
-
-13. [draft-ietf-idr-linklocal-capability](https://datatracker.ietf.org/doc/draft-ietf-idr-linklocal-capability/)  
-      **Shepherd:** Jie Dong,  Consensus Call: IDR Chairs (Sue, Keyur, Jeff)  
-      **Status:** **WG LC** May 13 to June 10, 2nd WG LC: No support.  3rd WG LC: awaiting support 
-       **Implementations:** [2 implementations](https://wiki.ietf.org/en/group/idr/implementations/draft-ietf-idr-linklocal-capability) 
 
 
 # Previously Approved but Needs to be Advanced?

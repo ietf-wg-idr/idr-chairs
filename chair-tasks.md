@@ -46,9 +46,5 @@
 
 ------
 
- ### Jie Dong: (November 17, 2026) 
-
-1. [draft-ietf-idr-linklocal-capability](https://datatracker.ietf.org/doc/draft-ietf-idr-linklocal-capability/)  
-   **Shepherd:** Jie  
-   **Status:** Edit Shepherd report after Sue Calls WG consensus.
+ ### Jie Dong:
 
