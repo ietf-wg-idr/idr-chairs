@@ -1,3 +1,11 @@
+# Completed since IETF 127
+
+Published RFCs:
+
+* [RFC 10085](https://www.rfc-editor.org/info/rfc10085/) - BGP Flow Specification Redirect-to-IP Action
+* [RFC 10093](https://www.rfc-editor.org/info/rfc10093/) - BGP Next Hop-Dependent Characteristics Attribute
+* [RFC 10101](https://www.rfc-editor.org/info/rfc10101/) - Virtual Private Network (VPN) Prefix Outbound Route Filter (ORF) for BGP-4
+
 # Completed since IETF 125 - (Update planned by 10/19/2026) -
 
 Published RFCs:

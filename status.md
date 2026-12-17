@@ -3,17 +3,7 @@
 1. [draft-ietf-idr-bgpls-sr-vtn-mt](https://datatracker.ietf.org/doc/draft-ietf-idr-bgpls-sr-vtn-mt/)   
   **Shepherd**: Susan Hares  
     **Status:** Approved 21 October, 2025. MISREF on LSR and SPRING documents.  
-2. [draft-ietf-idr-flowspec-redirect-ip](https://datatracker.ietf.org/doc/draft-ietf-idr-flowspec-redirect-ip/)
-   **Shepherd:** Susan Hares. 
-   **Status:** RFC Editor (Feb-07-2026 to Feb-21-2026), Changes: 1 WG LC (3/14 to 3/21, closed 4/16), 5 implementations, IESG Ok: 5/27/2026
-3. [draft-ietf-idr-nhc](https://datatracker.ietf.org/doc/draft-ietf-idr-nhc/) **(WGLC time 22 December, 2025 to 16 January, 2026)** 
-   **Shepherd:** Susan Hares, **Status:** Submitted to IESG WG LC with Consensus (Dec 2025 - Jan 2025), Shepherd's review:(3/25/2026),
-   **Status:** IESG Review of -05: June-04-2026, IESG OK: June-06-2026
-   [Implementations](https://wiki.ietf.org/group/idr/implementations/draft-ietf-idr-nhc) - Juniper, H3C, FRR,
-4. [draft-ietf-idr-vpn-prefix-orf](https://datatracker.ietf.org/doc/draft-ietf-idr-vpn-prefix-orf/)   
-   **Shepherd**: Keyur Patel  
-   **Status:** Finished WGLC March 2026. Submitted on **March 15, 2026**.IESG OK:July-07-2026.
-5. [draft-ietf-idr-rfc4360bis](https://datatracker.ietf.org/doc/draft-ietf-idr-rfc4360-bis/)  
+2. [draft-ietf-idr-rfc4360bis](https://datatracker.ietf.org/doc/draft-ietf-idr-rfc4360-bis/)  
    **Shepherd:** Keyur Patel  
    **Status:** IESG approved: July 14, 2026, approved:  
 6. [draft-ietf-idr-bgp-ls-sr-epe-over-l2bundle-02](https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-ls-sr-epe-over-l2bundle/)  
@@ -79,7 +69,7 @@
 	* [29-30 issue 110](https://github.com/ietf-wg-idr/draft-ietf-idr-sdwan-edge-discovery/issues/118)
     
 	* [30-31 issue 127](https://github.com/ietf-wg-idr/draft-ietf-idr-sdwan-edge-discovery/issues/127)
-     
+    
    * [Pre-32 Pull-request 129](https://github.com/ietf-wg-idr/draft-ietf-idr-sdwan-edge-discovery/pull/129)
    
    * [Pre-32 Pull-request 130](https://github.com/ietf-wg-idr/draft-ietf-idr-sdwan-edge-discovery/pull/130)
